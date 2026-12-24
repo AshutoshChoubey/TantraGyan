@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/15hbo2dwhfzx3.js"
+3:"LanguageProvider"
+4:I[38447,["$2"],"$3"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/2bqe42i36xej2.js"
+e:"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/3ex06kii28dv9.js"
+f:I[39516,["$2","$d","$e"],"LocalizedLegal"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/0yqwd_p60e8qt.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"type":"privacy"}],[["$","script","script-0",{"src":"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/2bqe42i36xej2.js","async":true}],["$","script","script-1",{"src":"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/3ex06kii28dv9.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$8"}}]]
+9:[["children",{"s":"privacy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/0yqwd_p60e8qt.css","precedence":"next"}],["$","script","script-0",{"src":"/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/15hbo2dwhfzx3.js","async":true}]],["$","html",null,{"lang":"en","className":"_0bjUvq_variable ZPbyaG_variable BxwSKq_variable OCLZBG_variable R6HXCW_variable","children":["$","body",null,{"className":"bg-ink font-sans text-bone antialiased","children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07070a"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy Policy | Tantra Gyan Research Center"}],["$","meta","1",{"name":"description","content":"Astrologer Ashutosh Kumar Choubey — 10+ years in Vedic Astrology & Bhrigu Nandi Nadi. Worked in AstroTalk, AstroSage & AstroLocal. Creator of the advanced Kundli Studio Web & Android app (BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & all Varga charts, Dasha & Transit) and author of 4 Jyotish Granthas (t.worldgyan.com). Consultations from ₹999 (₹1,999 / 60 min)."}],["$","meta","2",{"name":"keywords","content":"Astrologer Ashutosh Kumar Choubey,Astrologer Ashutosh Kumar Chaubey,Vedic Astrology consultation India,Bhrigu Nandi Nadi,AstroTalk astrologer,AstroSage astrologer,AstroLocal astrologer,Kundli Studio,Tantra Gyan Research Center,TantraGyan108,Vedic Jyotish Mahagranth"}],["$","link","3",{"rel":"canonical","href":"https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/privacy/"}],["$","meta","4",{"property":"og:title","content":"Astrologer Ashutosh Kumar Choubey | Tantra Gyan Research Center"}],["$","meta","5",{"property":"og:description","content":"10+ years of Vedic Astrology & Bhrigu Nandi Nadi. Worked in AstroTalk, AstroSage & AstroLocal. Creator of Kundli Studio (Web & Android: BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & Varga charts, Dasha & Transit) and 4 Jyotish Granthas."}],["$","meta","6",{"property":"og:url","content":"https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/"}],["$","meta","7",{"property":"og:site_name","content":"Tantra Gyan Research Center"}],["$","meta","8",{"property":"og:locale","content":"en_IN"}],["$","meta","9",{"property":"og:image","content":"https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/images/ashutosh-suit-studio-portrait.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"1500"}],["$","meta","12",{"property":"og:image:alt","content":"Portrait of Astrologer Ashutosh Kumar Choubey"}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]}]}],null]}],"$L20"]}],"p":"$@21","v":null,"s":"$8"}},"u":"$@22","b":"uPNUrr1bc8ggvem0c_eRR"}
+23:I[27201,["$2"],"IconMark"]
+12:null
+18:["$","meta","13",{"property":"og:type","content":"profile"}]
+19:["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}]
+1a:["$","meta","15",{"name":"twitter:title","content":"Astrologer Ashutosh Kumar Choubey | Vedic Astrology & Kundli Studio"}]
+1b:["$","meta","16",{"name":"twitter:description","content":"Worked in AstroTalk, AstroSage & AstroLocal. Built Kundli Studio (Web & Android) with BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & all Varga charts, Dasha & Transit. Consultations at ₹1,999 / 60 min."}]
+1c:["$","meta","17",{"name":"twitter:image","content":"https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/images/ashutosh-suit-studio-portrait.jpg"}]
+1d:["$","link","18",{"rel":"icon","href":"/astrologer-ashutosh-kumar-chaubey/icons/icon-192.svg"}]
+1e:["$","link","19",{"rel":"apple-touch-icon","href":"/astrologer-ashutosh-kumar-chaubey/icons/icon-192.svg"}]
+1f:["$","$L23","20",{}]
+20:["$","meta",null,{"name":"next-size-adjust","content":""}]
+8:300
+22:true
+8:C
+a:"$undefined"
+7:"$undefined"
+21:"$undefined"
+13:"$undefined"

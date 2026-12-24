@@ -1,0 +1,10 @@
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/chunks/0yqwd_p60e8qt.css","style"]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/media/707978d2a38e183d-s.p.1w_qz2ahumqmz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/media/a582cd8757547b1f-s.p.2oqonvbxcl6a7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/astrologer-ashutosh-kumar-chaubey/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
+0:{"b":"uPNUrr1bc8ggvem0c_eRR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

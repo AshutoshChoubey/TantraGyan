@@ -7,3 +7,9 @@ venv/
 vendor/
 astrology-book-engine/vendor/
 
+
+# Embedded astrologer portfolio build artifacts
+astrologer-portfolio-app/node_modules/
+astrologer-portfolio-app/.next/
+astrologer-portfolio-app/out/
+astrologer-portfolio-app/tsconfig.tsbuildinfo

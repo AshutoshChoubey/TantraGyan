@@ -10,7 +10,7 @@
  * - Complete Self-Purging: Clean cache wiping when user disables offline mode or updates edition
  */
 
-const APP_VERSION = '4.0.0';
+const APP_VERSION = '4.1.0';
 const CACHE_NAME = `tantragyan-v${APP_VERSION}`;
 const FONT_CACHE_NAME = 'tantragyan-fonts-v4.0';
 
@@ -128,8 +128,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Bypass service worker entirely for book engine build artifacts and PDF downloads
-  if (url.pathname.includes('/astrology-book-engine/') || url.pathname.endsWith('.pdf')) {
+  // Bypass service worker entirely for book engine build artifacts, embedded astrologer portfolio, and PDF downloads
+  if (
+    url.pathname.includes('/astrology-book-engine/') ||
+    url.pathname.includes('/astrologer-ashutosh-kumar-chaubey') ||
+    url.pathname.includes('/astrologer-ashutosh-kumar-choubey') ||
+    url.pathname.endsWith('.pdf')
+  ) {
     return;
   }
 

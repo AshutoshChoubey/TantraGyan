@@ -1,2 +1,4 @@
-# Cloudflare Pages Redirects
+# Cloudflare Pages / Workers Static Redirects
 /manifest.json    /manifest.webmanifest    301
+/astrologer-ashutosh-kumar-choubey    /astrologer-ashutosh-kumar-chaubey/    301
+/astrologer-ashutosh-kumar-choubey/*  /astrologer-ashutosh-kumar-chaubey/:splat  301
