@@ -74,14 +74,16 @@ export function OpeningSequence({ onDone }: { onDone: () => void }) {
             exit={{ opacity: 0, filter: "blur(6px)" }}
             transition={{ duration: 0.55 }}
           >
-            <motion.div
-              className="grid h-16 w-16 place-items-center rounded-full border border-amber/50 bg-crimson/20 text-3xl text-amber shadow-[0_0_40px_rgba(255,176,32,0.45)]"
+            <motion.img
+              src={astrologerProfile.portraits.logo}
+              alt="WorldGyan"
+              width={72}
+              height={72}
+              className="h-16 w-16 rounded-full object-cover shadow-[0_0_30px_rgba(255,176,32,0.5)]"
               initial={{ scale: 0.72, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 1, ease: EASE }}
-            >
-              ॐ
-            </motion.div>
+            />
             <motion.p
               className="font-sans text-xs font-bold uppercase tracking-[0.28em] text-bone sm:text-sm"
               initial={{ letterSpacing: "0.14em", opacity: 0 }}
@@ -150,6 +152,7 @@ export function OpeningSequence({ onDone }: { onDone: () => void }) {
           <Magnetic>
             <button
               type="button"
+              data-cursor="play"
               onClick={onDone}
               tabIndex={beat >= 6 ? 0 : -1}
               className="group flex items-center gap-3 rounded-full bg-bone px-9 py-4 font-sans text-base font-bold tracking-wide text-ink shadow-[0_0_60px_rgba(229,19,43,0.45)] transition hover:bg-white"

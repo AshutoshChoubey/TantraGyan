@@ -26,8 +26,8 @@ export function LocalizedLegal({ type }: { type: "privacy" | "terms" }) {
         [
           "Consultations",
           "Consultation की जानकारी",
-          "Appointments, availability and flat fees (₹999 / 30 min, ₹1,999 / 60 min, ₹2,999 / 90 min) are confirmed directly through WhatsApp. Rescheduling requests should be made at least 24 hours before the confirmed time.",
-          "Appointment, उपलब्ध समय और निश्चित शुल्क (₹999 / 30 मिनट, ₹1,999 / 60 मिनट, ₹2,999 / 90 मिनट) सीधे WhatsApp पर confirm होते हैं। समय बदलने का अनुरोध कम से कम 24 घंटे पहले करें।",
+          "Appointments, availability and flat fees (₹1,999 / 30 min, ₹3,500 / 60 min, ₹5,100 / 90 min) are confirmed directly through WhatsApp. Rescheduling requests should be made at least 24 hours before the confirmed time.",
+          "Appointment, उपलब्ध समय और निश्चित शुल्क (₹1,999 / 30 मिनट, ₹3,500 / 60 मिनट, ₹5,100 / 90 मिनट) सीधे WhatsApp पर confirm होते हैं। समय बदलने का अनुरोध कम से कम 24 घंटे पहले करें।",
         ],
         [
           "Resources and workshops",

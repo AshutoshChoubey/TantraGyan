@@ -43,8 +43,8 @@ export function FinalCTA({ onReplay }: { onReplay: () => void }) {
 
   const ctas = [
     {
-      label: t("Consult · ₹1,999", "परामर्श · ₹1,999"),
-      href: whatsappUrl(t("Hello Ashutosh ji, I would like to book a consultation (₹1,999 / 60 min).", "नमस्ते आशुतोष जी, मैं ₹1,999 (60 मिनट) का परामर्श बुक करना चाहता/चाहती हूँ।")),
+      label: t("Consult · ₹3,500", "परामर्श · ₹3,500"),
+      href: whatsappUrl(t("Hello Ashutosh ji, I would like to book a consultation (₹3,500 / 60 min).", "नमस्ते आशुतोष जी, मैं ₹3,500 (60 मिनट) का परामर्श बुक करना चाहता/चाहती हूँ।")),
       primary: true,
     },
     { label: "t.worldgyan.com", href: astrologerProfile.links.booksPortal },

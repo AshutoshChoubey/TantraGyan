@@ -35,8 +35,8 @@ export function AboutSection({ onNavigate }: { onNavigate: (id: string) => void 
 
   const booking = whatsappUrl(
     t(
-      "Hello Ashutosh ji, I would like to book an astrology consultation (₹1,999 / 60 min).",
-      "नमस्ते आशुतोष जी, मैं ₹1,999 (60 मिनट) वाला ज्योतिष परामर्श बुक करना चाहता/चाहती हूँ।",
+      "Hello Ashutosh ji, I would like to book an astrology consultation (₹3,500 / 60 min).",
+      "नमस्ते आशुतोष जी, मैं ₹3,500 (60 मिनट) वाला ज्योतिष परामर्श बुक करना चाहता/चाहती हूँ।",
     ),
   );
 
@@ -197,7 +197,7 @@ export function AboutSection({ onNavigate }: { onNavigate: (id: string) => void 
               rel="noopener noreferrer"
               className="flex min-h-11 items-center gap-2 rounded-md bg-crimson px-5 text-sm font-bold text-white shadow-[0_0_24px_rgba(229,19,43,0.4)] transition hover:bg-crimson-2"
             >
-              {t("Book Consultation (₹1,999)", "परामर्श बुक करें (₹1,999)")}
+              {t("Book Consultation (₹3,500)", "परामर्श बुक करें (₹3,500)")}
             </a>
             <a
               href={astrologerProfile.links.booksPortal}

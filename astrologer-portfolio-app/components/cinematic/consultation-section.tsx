@@ -18,8 +18,8 @@ export function ConsultationSection() {
         aside={
           <p className="max-w-sm text-sm leading-relaxed text-mist">
             {t(
-              "Benchmarked fairly for 10+ years of experience (India independent range ₹1,500–₹3,000 / hr vs ₹20–₹75+/min on apps). No clock rush. Zero upsells.",
-              "10+ वर्षों के अनुभव के अनुरूप उचित व निश्चित शुल्क (ऐप्स पर ₹20–₹75+/मिनट के बजाय बिना जल्दबाजी के पूरा समय)। कोई छिपा खर्च नहीं।",
+              "Senior 10+ year practitioner flat pricing (India detailed reading range ₹2,500–₹5,100 vs ₹50–₹75+/min on apps). Includes pre-session chart preparation. Zero upsells.",
+              "10+ वर्षों के वरिष्ठ अनुभव एवं पूर्व-तैयारी के अनुरूप निश्चित शुल्क (ऐप्स पर ₹50–₹75+/मिनट के बजाय बिना जल्दबाजी के पूरा समय)। कोई छिपा खर्च नहीं।",
             )}
           </p>
         }

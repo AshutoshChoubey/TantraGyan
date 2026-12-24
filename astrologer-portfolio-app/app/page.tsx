@@ -27,6 +27,7 @@ import { MilestonesSection } from "@/components/cinematic/milestones-section";
 import { ConsultationSection } from "@/components/cinematic/consultation-section";
 import { PlayIntroModal } from "@/components/cinematic/play-intro-modal";
 import { FinalCTA } from "@/components/cinematic/final-cta";
+import { ClickRippleManager, CustomCursor } from "@/components/cinematic/interactive-effects";
 
 const INTRO_SEEN_KEY = "tg-astrologer-intro-seen";
 
@@ -124,8 +125,8 @@ export default function Home() {
 
   const booking = whatsappUrl(
     t(
-      "Hello Ashutosh ji, I would like to book the 60-minute consultation (₹1,999).",
-      "नमस्ते आशुतोष जी, मैं ₹1,999 (60 मिनट) वाला परामर्श बुक करना चाहता/चाहती हूँ।",
+      "Hello Ashutosh ji, I would like to book the 60-minute consultation (₹3,500).",
+      "नमस्ते आशुतोष जी, मैं ₹3,500 (60 मिनट) वाला परामर्श बुक करना चाहता/चाहती हूँ।",
     ),
   );
 
@@ -208,6 +209,8 @@ export default function Home() {
   return (
     <LayoutGroup>
       <div className="grain" aria-hidden="true" />
+      <ClickRippleManager />
+      <CustomCursor />
 
       <AnimatePresence>
         {stage === "opening" && <OpeningSequence key="opening" onDone={finishIntro} />}

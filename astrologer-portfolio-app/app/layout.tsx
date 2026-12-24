@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Tantra Gyan Research Center",
   },
   description:
-    "Astrologer Ashutosh Kumar Choubey — 10+ years in Vedic Astrology & Bhrigu Nandi Nadi. Worked in AstroTalk, AstroSage & AstroLocal. Creator of the advanced Kundli Studio Web & Android app (BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & all Varga charts, Dasha & Transit) and author of 4 Jyotish Granthas (t.worldgyan.com). Consultations from ₹999 (₹1,999 / 60 min).",
+    "Astrologer Ashutosh Kumar Choubey — 10+ years in Vedic Astrology & Bhrigu Nandi Nadi. Worked in AstroTalk, AstroSage & AstroLocal. Creator of the advanced Kundli Studio Web & Android app (BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & all Varga charts, Dasha & Transit) and author of 4 Jyotish Granthas (t.worldgyan.com). Consultations from ₹1,999 (₹3,500 / 60 min).",
   keywords: [
     "Astrologer Ashutosh Kumar Choubey",
     "Astrologer Ashutosh Kumar Chaubey",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Astrologer Ashutosh Kumar Choubey | Vedic Astrology & Kundli Studio",
     description:
-      "Worked in AstroTalk, AstroSage & AstroLocal. Built Kundli Studio (Web & Android) with BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & all Varga charts, Dasha & Transit. Consultations at ₹1,999 / 60 min.",
+      "Worked in AstroTalk, AstroSage & AstroLocal. Built Kundli Studio (Web & Android) with BNN, Ashtakavarga, Jaimini Sutra, D1/D9 & all Varga charts, Dasha & Transit. Consultations at ₹3,500 / 60 min.",
     images: [`${BASE_PATH}/images/ashutosh-suit-studio-portrait.jpg`],
   },
 };

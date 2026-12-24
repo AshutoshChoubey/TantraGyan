@@ -114,7 +114,7 @@ export function CinematicNavbar({ onNavigate }: { onNavigate: (id: string) => vo
             onClick={() => go("consultation")}
             className="hidden md:inline-flex items-center rounded-full bg-bone px-4 py-1.5 text-xs font-bold text-ink transition hover:bg-white"
           >
-            {t("Book · ₹1,999", "बुक · ₹1,999")}
+            {t("Book · ₹3,500", "बुक · ₹3,500")}
           </button>
 
           <button
