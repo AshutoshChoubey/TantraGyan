@@ -1,0 +1,8 @@
+{
+  "name": "worldgyan-seo-tantragyan",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@unlighthouse/cli": "0.20.0"
+  }
+}

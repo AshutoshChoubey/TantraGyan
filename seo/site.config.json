@@ -1,0 +1,42 @@
+{
+  "repo_name": "TantraGyan",
+  "kind": "web",
+  "canonical_host": "https://t.worldgyan.com",
+  "routes": [
+    "/",
+    "/hindi.html",
+    "/english.html",
+    "/bhrigu-nandi-nadi.html",
+    "/bnn-reader.html",
+    "/kundali-ganita.html",
+    "/kundali-ganita-reader.html",
+    "/tantra-sadhana-siddhi.html",
+    "/sadhana-reader.html",
+    "/astrologer-ashutosh-kumar-chaubey/"
+  ],
+  "private_paths": [
+    "/scripts/",
+    "/.git/",
+    "/seo/"
+  ],
+  "noindex_routes": [
+    "/bhrigu-nandi-nadi-print.html",
+    "/kundali-ganita-print.html",
+    "/tantra-sadhana-print.html"
+  ],
+  "public_image_prefixes": [
+    "/assets/",
+    "/astrologer-ashutosh-kumar-chaubey/images/"
+  ],
+  "allowed_image_hosts": [
+    "t.worldgyan.com"
+  ],
+  "llms_txt_path": "/llms.txt",
+  "public_dirs": [
+    "assets",
+    "css",
+    "js"
+  ],
+  "fixture_og_image": "https://t.worldgyan.com/assets/og-image.jpg",
+  "ai_policy_note": "Existing robots.txt explicitly welcomes search and AI crawlers (OAI-SearchBot, GPTBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, etc.). Preserved unchanged; added Disallow: /seo/ to keep audit tooling out of search crawls."
+}

@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 venv/
 vendor/
+!/seo/vendor/
 astrology-book-engine/vendor/
 
 

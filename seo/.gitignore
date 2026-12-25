@@ -1,0 +1,17 @@
+/.work/
+/reports/
+__pycache__/
+*.pyc
+node_modules/
+.unlighthouse/
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.jks
+*.key
+*.sqlite*
+*.db
+*.db-*
+*.log

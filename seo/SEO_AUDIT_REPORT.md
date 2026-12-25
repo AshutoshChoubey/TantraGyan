@@ -1,0 +1,68 @@
+# SEO, AEO & GEO Audit Report — `TantraGyan` (`https://t.worldgyan.com`)
+
+- **Repository:** `https://github.com/AshutoshChoubey/TantraGyan`
+- **Branch:** `seo/aeo-geo-integration-2026-12-26`
+- **Baseline Commit SHA:** `d5f78cba052eac076bf686b4ac1bdee57a89ff2f`
+- **Purpose & Stack:** Static HTML/CSS/JS digital library & PWA deployed on Cloudflare Pages (`https://t.worldgyan.com`, `_headers`, `_redirects`, `llms.txt`, `llms-full.txt`, PDFs, bilingual Hindi/English Vedic Astrology, Bhrigu Nandi Nadi, Kundali Ganita, and traditional Tantra Sadhana books/readers). Also embeds a pre-built static copy of the astrologer portfolio under `/astrologer-ashutosh-kumar-chaubey/`.
+- **Note on Existing Crawler Policy:** `robots.txt` explicitly welcomed traditional search engines and AI/LLM crawlers (`OAI-SearchBot`, `GPTBot`, `ChatGPT-User`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, `Applebot-Extended`, `CCBot`, etc.). All open allowances were preserved; RFC 9309 private exclusions (`Disallow: /scripts/`, `Disallow: /.git/`, and newly added `Disallow: /seo/`) were repeated in every named crawler group so named bots no longer bypassed them.
+
+## Installed Tools & Versions
+
+| Tool | Version / Commit | License | Status |
+| --- | --- | --- | --- |
+| WorldGyan Deterministic Web & AI Discovery Audit (`seo/run.py`, `seo/web/checks.py`) | v2.0 (adapted from `vedic-astrology-kundali-studio/seo/`) | Repo license | Installed & verified |
+| Unlighthouse / Lighthouse (`seo/web/package.json`, `package-lock.json`) | `@unlighthouse/cli@0.20.0` (tag `61be05cf66de49ab55217609bafb1c15340cfc83`) | MIT | Locked & executed against local root (Chrome 159) |
+| Claude SEO (`seo/vendor/claude-seo/scripts/`) | `v3.0.1` (`63e1a59`) | MIT | Installed (no API keys, no Claude runtime, no `.git`) |
+| AsoBeast | N/A | AGPL-3.0-only | Not installed — no mobile app / store listing |
+
+## Before / After Deterministic Findings
+
+- **Before:** `156 PASS / 37 FAIL / 10 BLOCKED / 5 N/A / 2 NOT RUN`
+- **After:** **`202 PASS / 1 FAIL / 0 BLOCKED / 5 N/A / 2 NOT RUN`**
+
+### Key Issues Fixed
+
+1. **Broken `og:image` & missing social cards on `/`:** `index.html` referenced nonexistent `assets/og-cover.png`; updated to verified `https://t.worldgyan.com/assets/og-image.jpg`, added `og:image:alt`, full `twitter:card` tags with `twitter:image:alt`, and `WebSite` + `Person` JSON-LD.
+2. **Broken `hreflang` & canonical conflicts:** Fixed `index.html` `hreflang` links (`/hindi`, `/english` → `/hindi.html`, `/english.html`); changed `hindi.html`, `english.html`, and `kundali-ganita-reader.html` from `canonical="https://t.worldgyan.com/"` to true self-canonicals; fixed `english.html` duplicate `hreflang="en"` label on the Hindi link.
+3. **RFC 9309 `robots.txt` bypass (10/10 crawler blocks resolved):** Named crawler groups previously replaced `User-agent: *` and dropped `Disallow: /scripts/` and `Disallow: /.git/`. Repeated `/scripts/`, `/.git/`, and `/seo/` exclusions across every crawler group while preserving existing open access.
+4. **Duplicate & incomplete `sitemap.xml`:** Removed duplicate `/index.html` and non-HTML text files (`llms.txt`, `llms-full.txt`); added missing canonical HTML books/readers (`bhrigu-nandi-nadi.html`, `bnn-reader.html`, `tantra-sadhana-siddhi.html`, `sadhana-reader.html`) → 10 unique canonical URLs.
+5. **Social image metadata across book/reader pages:** Added missing `og:image`/`og:image:alt` and `twitter:image:alt` across all book/reader pages and the embedded `/astrologer-ashutosh-kumar-chaubey/` page.
+6. **Print-only pages:** Added `<meta name="robots" content="noindex, follow">` to `bhrigu-nandi-nadi-print.html`, `kundali-ganita-print.html`, and `tantra-sadhana-print.html`.
+7. **Duplicate H1 & heading hierarchy:** Demoted second `<h1>` in `hindi.html` and `english.html` to `<h2>`; fixed `h1 → h3` Table of Contents skips across `hindi.html`, `english.html`, `bnn-reader.html`, `kundali-ganita-reader.html`, `sadhana-reader.html`, and fixed all 14 heading skips in `kundali-ganita.html`.
+8. **Crawlable navigation (`8/10 → 10/10`):** Added Hindi/English edition links on `index.html` and updated `index.html` back-links inside `hindi.html`/`english.html` to `/`.
+9. **Unique titles & descriptions:** Disambiguated `hindi.html`, `english.html`, and `kundali-ganita-reader.html` titles/descriptions.
+10. **`.gitignore` precision fix:** Added `!/seo/vendor/` immediately after `vendor/` so only `seo/vendor/claude-seo/` is version-controlled without tracking unrelated vendored files.
+
+### Remaining Deterministic Fail (1)
+
+- `/astrologer-ashutosh-kumar-chaubey/:heading-hierarchy` (`skips=1`): pre-built embedded Next.js copy of the astrologer portfolio (fixed at source in `AstrologerAshutoshChoubey` `components/cinematic/holographic-badge.tsx`; will clear automatically the next time that embedded export is rebuilt and copied into `TantraGyan`).
+
+## Unlighthouse / Lighthouse Lab Scores (Local Static Root)
+
+*Lab scores only, not field CrUX data.*
+
+| Mode | Overall Avg (Perf / A11y / BP / SEO) | `/` | `/hindi.html` | `/kundali-ganita.html` | LCP / CLS / FCP / TBT |
+| --- | --- | --- | --- | --- | --- |
+| Mobile | 0.92 / 0.98 / 1.00 / 1.00 | 1.00 / 1.00 / 1.00 / 1.00 | 0.77 / 1.00 / 1.00 / 1.00 | 1.00 / 0.93 / 1.00 / 1.00 | 0.4 s / 0 / 0.4 s / 60 ms |
+| Desktop | 0.85 / 0.98 / 1.00 / 1.00 | 0.95 / 1.00 / 1.00 / 1.00 | 0.59 / 1.00 / 1.00 / 1.00 | 1.00 / 0.93 / 1.00 / 1.00 | 0.5 s / 0.009 / 0.5 s / 50 ms |
+
+## Tests & Hygiene
+
+- `python3 seo/run.py --local-dir .`: `202 PASS / 1 FAIL (embedded pre-built copy) / 0 BLOCKED`
+- `python3 -m unittest discover -s seo -t seo -p 'test_*.py' -v`: PASS (`4/4`)
+- `python3 seo/privacy_checks.py`: PASS (`83` public artifacts, `0` risky, `0` disallowed SEO files, `601/601` npm lock entries valid)
+- `claude-seo page_checks.py --file index.html`: `47` checks run, `0` Critical, `0` High, `3` Medium
+- Secret scan on staged diff: PASS
+
+## Remaining Limitations & Owner Follow-Up
+
+- **`/hindi.html` performance (`0.77` mobile / `0.59` desktop):** Single-file ~711 KB HTML flipbook creates heavier main-thread layout work; consider lazy-loading chapter pages if faster mobile CWV is needed.
+- **Embedded `/astrologer-ashutosh-kumar-chaubey/` sync:** Rebuild/re-export from `AstrologerAshutoshChoubey` after review to pull in the heading-hierarchy fix and `robots`/`sitemap` updates.
+- **Cloudflare Pages deployment:** Since `TantraGyan` deploys from the repository root, `robots.txt` disallows `/seo/`; consider adding a Cloudflare exclusion/build step so `seo/` isn't uploaded at all.
+- **Search Console / Bing (owner-authorized):** Verify `https://t.worldgyan.com`, submit `https://t.worldgyan.com/sitemap.xml`, and inspect bilingual `hreflang` consistency after deployment.
+
+## Reproducible Audit Command
+
+```bash
+python3 seo/run.py --local-dir . --report seo/reports/audit.json && python3 -m unittest discover -s seo -t seo -p 'test_*.py' -v && python3 seo/privacy_checks.py
+```
