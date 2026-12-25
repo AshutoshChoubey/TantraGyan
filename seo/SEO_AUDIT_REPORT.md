@@ -66,3 +66,12 @@
 ```bash
 python3 seo/run.py --local-dir . --report seo/reports/audit.json && python3 -m unittest discover -s seo -t seo -p 'test_*.py' -v && python3 seo/privacy_checks.py
 ```
+
+## Pass 2 — Live HTTP 307 Fix, Unified Entity Graph & `page_checks.py` Sweep (2026-12-26)
+
+- **Live `HTTP 307` fix discovered via `--live --discovery`:** Cloudflare Pages redirects `/*.html` (`307`) to extensionless URLs (`/hindi`, `/english`, `/bhrigu-nandi-nadi`, `/bnn-reader`, `/kundali-ganita`, `/kundali-ganita-reader`, `/tantra-sadhana-siddhi`, `/sadhana-reader` all return `HTTP 200`). Migrated `sitemap.xml`, `canonical`, `og:url`, `hreflang`, JSON-LD `Book.url`, internal links, and `llms.txt` to exact live extensionless URLs (keeping `.html` files intact on disk).
+- **Unified `@graph` JSON-LD on `index.html`:** Linked `WebSite`, `Organization` (`Tantra Gyan Research Center`), `Person` (`@id: https://me.worldgyan.com/#person`, dual identity as Vedic Astrologer/Author + Software/AI Engineer with full `sameAs`), `SoftwareApplication` (**Kundli Studio**, `https://kundli.worldgyan.com/`), and 4 `Book` entries for all published Jyotish Granthas.
+- **Embedded `/astrologer-ashutosh-kumar-chaubey/` fix:** Fixed `h1 → h3` skip (`h2` with identical Tailwind classes) and tightened title/description.
+- **Media & metadata compliance:** Tightened `/` (`<= 60` title, `<= 160` desc), `/hindi` & `/english` titles + aligned `og:url`, added exact SVG `width`/`height` attributes (including `?v=3.1` SVGs), and switched first content image in `bhrigu-nandi-nadi.html` to `loading="eager"`.
+- **Verification:** `seo/run.py --local-dir .` **`203 PASS / 0 FAIL / 0 BLOCKED / 5 N/A / 2 NOT RUN`**; `claude-seo page_checks.py` hit **`0 Critical / 0 High / 0 Medium / 0 Low`** on `/`, `/bhrigu-nandi-nadi`, and `/kundali-ganita` (and `0 Crit / 0 High / 0 Med / 1 Low` on `/hindi` & `/english`); `unittest` 4/4 PASS, `privacy_checks` 601/601 OK.
+- **Owner note:** `index.html`/`llms.txt` visibly list `tantraresearchcenter@gmail.com` while the embedded astrologer portfolio lists `TantraGyanResearchCenter@gmail.com`; both preserved verbatim for owner confirmation.

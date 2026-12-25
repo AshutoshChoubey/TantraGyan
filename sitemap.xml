@@ -4,8 +4,8 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://t.worldgyan.com/</loc>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://t.worldgyan.com/hindi.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://t.worldgyan.com/english.html" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://t.worldgyan.com/hindi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://t.worldgyan.com/english" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://t.worldgyan.com/" />
     <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
@@ -15,48 +15,48 @@
     </image:image>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/hindi.html</loc>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://t.worldgyan.com/hindi.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://t.worldgyan.com/english.html" />
+    <loc>https://t.worldgyan.com/hindi</loc>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://t.worldgyan.com/hindi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://t.worldgyan.com/english" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://t.worldgyan.com/" />
     <lastmod>2026-12-26</lastmod>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/english.html</loc>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://t.worldgyan.com/hindi.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://t.worldgyan.com/english.html" />
+    <loc>https://t.worldgyan.com/english</loc>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://t.worldgyan.com/hindi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://t.worldgyan.com/english" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://t.worldgyan.com/" />
     <lastmod>2026-12-26</lastmod>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/bhrigu-nandi-nadi.html</loc>
+    <loc>https://t.worldgyan.com/bhrigu-nandi-nadi</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/bnn-reader.html</loc>
+    <loc>https://t.worldgyan.com/bnn-reader</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/kundali-ganita.html</loc>
+    <loc>https://t.worldgyan.com/kundali-ganita</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/kundali-ganita-reader.html</loc>
+    <loc>https://t.worldgyan.com/kundali-ganita-reader</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/tantra-sadhana-siddhi.html</loc>
+    <loc>https://t.worldgyan.com/tantra-sadhana-siddhi</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://t.worldgyan.com/sadhana-reader.html</loc>
+    <loc>https://t.worldgyan.com/sadhana-reader</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.9</priority>
   </url>

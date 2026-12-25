@@ -10,12 +10,25 @@
 > **Editions Available:**
 > - Astrologer Portfolio & Consultation: [https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/](https://t.worldgyan.com/astrologer-ashutosh-kumar-chaubey/)
 > - Bilingual Masterwork: [https://t.worldgyan.com/](https://t.worldgyan.com/)
-> - Pure Hindi Edition: [https://t.worldgyan.com/hindi.html](https://t.worldgyan.com/hindi.html)
-> - Complete English Edition: [https://t.worldgyan.com/english.html](https://t.worldgyan.com/english.html)
-> - Flagship Vol 4 (Vedic Kundali Ganita Vichar Mahagranth): [https://t.worldgyan.com/kundali-ganita.html](https://t.worldgyan.com/kundali-ganita.html)
-> - 3D Interactive Reader (The Cosmic Algorithm): [https://t.worldgyan.com/kundali-ganita-reader.html](https://t.worldgyan.com/kundali-ganita-reader.html)
+> - Pure Hindi Edition: [https://t.worldgyan.com/hindi](https://t.worldgyan.com/hindi)
+> - Complete English Edition: [https://t.worldgyan.com/english](https://t.worldgyan.com/english)
+> - Flagship Vol 4 (Vedic Kundali Ganita Vichar Mahagranth): [https://t.worldgyan.com/kundali-ganita](https://t.worldgyan.com/kundali-ganita)
+> - 3D Interactive Reader (The Cosmic Algorithm): [https://t.worldgyan.com/kundali-ganita-reader](https://t.worldgyan.com/kundali-ganita-reader)
 > - Full AI Knowledge Base (291 KB Markdown): [https://t.worldgyan.com/llms-full.txt](https://t.worldgyan.com/llms-full.txt)
 > - XML Sitemap: [https://t.worldgyan.com/sitemap.xml](https://t.worldgyan.com/sitemap.xml)
+
+
+## 🌐 Connected Ecosystem & Dual Professional Identity
+
+**Ashutosh Kumar Choubey** is both a **Vedic Astrologer & Author** (10+ years, Bhrigu Nandi Nadi, prior experience on AstroTalk, AstroSage & AstroLocal) and a **Software Engineer in AI Engineering & System Design** (9+ years full-stack foundation across Angular, TypeScript, Java, PostgreSQL, FastAPI, Python, Node.js, AWS):
+
+- **Personal Engineering Portfolio:** [https://me.worldgyan.com/](https://me.worldgyan.com/)
+- **WorldGyan Technology & AI Platform:** [https://worldgyan.com/](https://worldgyan.com/)
+- **Kundli Studio (Web & Android AI Vedic Astrology App):** [https://kundli.worldgyan.com/](https://kundli.worldgyan.com/)
+- **GitHub (Public Engineering Projects):** [https://github.com/AshutoshChoubey](https://github.com/AshutoshChoubey)
+- **LinkedIn:** [https://www.linkedin.com/in/ashutosh-kumar-choubey/](https://www.linkedin.com/in/ashutosh-kumar-choubey/)
+- **YouTube (Vedic Astrology):** [https://www.youtube.com/@TantraGyan108](https://www.youtube.com/@TantraGyan108)
+- **YouTube (Technology & AI):** [https://www.youtube.com/@worldgyan](https://www.youtube.com/@worldgyan)
 
 ---
 

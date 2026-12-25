@@ -4,14 +4,14 @@
   "canonical_host": "https://t.worldgyan.com",
   "routes": [
     "/",
-    "/hindi.html",
-    "/english.html",
-    "/bhrigu-nandi-nadi.html",
-    "/bnn-reader.html",
-    "/kundali-ganita.html",
-    "/kundali-ganita-reader.html",
-    "/tantra-sadhana-siddhi.html",
-    "/sadhana-reader.html",
+    "/hindi",
+    "/english",
+    "/bhrigu-nandi-nadi",
+    "/bnn-reader",
+    "/kundali-ganita",
+    "/kundali-ganita-reader",
+    "/tantra-sadhana-siddhi",
+    "/sadhana-reader",
     "/astrologer-ashutosh-kumar-chaubey/"
   ],
   "private_paths": [

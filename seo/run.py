@@ -45,6 +45,9 @@ def resolve_local_file(base_dir: Path, path: str) -> Path:
     direct = base_dir / clean
     if direct.is_file():
         return direct
+    as_html = base_dir / (clean.rstrip("/") + ".html")
+    if as_html.is_file():
+        return as_html
     nested = base_dir / clean.rstrip("/") / "index.html"
     if nested.is_file():
         return nested
