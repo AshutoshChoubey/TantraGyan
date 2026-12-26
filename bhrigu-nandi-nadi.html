@@ -511,6 +511,11 @@
       font-size: 1.4rem;
       color: var(--text-muted);
       cursor: pointer;
+      min-width: 32px;
+      min-height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .toc-list {
@@ -729,6 +734,15 @@
         height: 28px;
         min-width: 28px;
         font-size: 0.85rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .reader-footer a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 32px;
+        padding-block: 4px;
       }
     }
   </style>

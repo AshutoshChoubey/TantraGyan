@@ -82,3 +82,17 @@ python3 seo/run.py --local-dir . --report seo/reports/audit.json && python3 -m u
 - **Before:** 5 horizontal overflows (`/` @ `320×568` `+15px` clipping 4th nav button; `/kundali-ganita` `+266px`/`+226px`/`+196px`/`+156px` across `320`–`430px` from unwrapped `.data-table`s and `minmax(280px, 1fr)` TOC grid; `289px` sticky header on phones).
 - **Fixed:** Added responsive `@media (max-width: 640px)` header & hero-quote layout to `index.html` (`190px → 119px` height at `320px`, zero clipping); wrapped all 12 `.data-table` blocks in `.table-scroll` (`overflow-x: auto; -webkit-overflow-scrolling: touch`) and added responsive `@media (max-width: 768px)` header/TOC/button-grid styles to `kundali-ganita.html`.
 - **After:** **`60/60` renders: `0` overflows, `0` broken images, `0` viewport/zoom-lock defects.** Visually verified `360×800`, `390×844`, `768×1024`, and `1440×900` screenshots.
+
+## Pass 4 — Flipbook `<h1>`, Tap Targets & Astrologer Readability Polish (2026-12-26)
+
+- **Flipbook runtime `<h1>` fix:** Updated `js/book-engine.js` (`renderSinglePageContent`) to promote `#page-data-1`'s `h2.cover-title-hindi` to `<h1>` when rendered into `#right-page-container` (`pageNum === 1`) and no `<h1>` exists in that sheet — preserving exactly `1` `<h1>` in static HTML and restoring exactly `1` visible `<h1>` at runtime across `/hindi` and `/english`.
+- **Touch targets & cache busting:** Raised `.font-zoom-btn` in `css/book.css` to `min-width: 38px; min-height: 32px`; bumped `js/book-engine.js?v=5.2` and `css/book.css?v=5.1` across all 7 flipbook HTML pages; raised mobile (`<= 768px`) standalone footer and language-edition `<nav>` links on `index.html`, `.toc-close-btn` and `.reader-footer a` on `bhrigu-nandi-nadi.html`.
+- **Embedded astrologer polish (`astrologer-ashutosh-kumar-chaubey/index.html`):** Injected `<style id="mobile-seo-polish">` in `<head>` (without mutating hashed `_next/static/chunks/*.css` or React DOM) lifting `.text-[9px]`/`.text-[10px]` to `0.6875rem` (`11px` floor) and setting `min-height: 32px; min-width: 32px` on mobile `tel:`/`mailto:`, `Flip Photo`, `↑ BACK TO TOP`, `▶ REPLAY INTRO`, `PRIVACY`, and `TERMS` controls.
+- **10-Device Responsive Audit (`6 routes × 10 viewports = 60 Chrome 159 renders`):** **`60/60` pass — `0` overflows, `0` broken images, `0` bad viewports, `0` missing `<h1>`.**
+  - `/` @ `390×844`: small taps `18 → 0`, tiny text `0` (`@320×568` header `119px`, no overflow).
+  - `/hindi.html` & `/english.html` @ `390×844`: `h1Visible: false → true`, small taps `2 → 0`, tiny text `0`.
+  - `/bhrigu-nandi-nadi.html` @ `390×844`: small taps `2 → 0`, tiny text `0`.
+  - `/kundali-ganita.html` @ `320×568` & `390×844`: sticky header `0`, small taps `0`, tiny text `0`.
+  - `/astrologer-ashutosh-kumar-chaubey/` @ `320×568` & `390×844`: small taps `7 → 0`, tiny text `8 → 0`.
+- **Verification:** `seo/run.py --local-dir .` **`203 PASS / 0 FAIL / 5 N/A / 2 NOT RUN`**, `unittest` `4/4` PASS, `privacy_checks.py` `0` risky / `0` disallowed / `0` unapproved (`601` locked deps checked), `claude-seo page_checks.py`: `0/0/0/0` on `/` and `/bhrigu-nandi-nadi` (`1 Low` pre-existing `wide-dom-node` on `/hindi` & `/english` from hidden 88-page book store; `1 Med` pre-existing `images-missing-dimensions` on Next.js export `astrologer-ashutosh-kumar-chaubey/`).
+- **Remaining limits:** Physical iOS/Android hardware testing not run; owner email-casing confirmation (`tantraresearchcenter@gmail.com` vs `TantraGyanResearchCenter@gmail.com`) remains open.

@@ -1274,6 +1274,15 @@ class BookEngine {
   renderSinglePageContent(container, pageDataNode, pageNum) {
     if (!container) return;
     container.innerHTML = this.getPageHTML(pageNum);
+    if (pageNum === 1 && container === this.rightPageEl) {
+      const h2Cover = container.querySelector('h2.cover-title-hindi');
+      if (h2Cover && !container.querySelector('h1')) {
+        const h1 = document.createElement('h1');
+        h1.className = h2Cover.className;
+        h1.innerHTML = h2Cover.innerHTML;
+        h2Cover.replaceWith(h1);
+      }
+    }
     this.decoratePlanetBadges(container);
   }
 
